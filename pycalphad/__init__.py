@@ -20,6 +20,7 @@ from pycalphad.core.equilibrium import equilibrium
 from pycalphad.plot.binary import binplot
 from pycalphad.plot.ternary import ternplot
 from pycalphad.plot.eqplot import eqplot
+from pycalphad.simulations.scheil import simulate_scheil_solidification
 
 # Set the version of pycalphad
 try:
